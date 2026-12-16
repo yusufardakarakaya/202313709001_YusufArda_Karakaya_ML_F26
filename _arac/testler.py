@@ -4,7 +4,7 @@ Kullanım (proje kökünden):
     python _arac/testler.py --calisma-dizini <boş geçici klasör> [--eski-python <başka sürümlü python.exe>]
 
 Depo (son commit) geçici klasöre klonlanır; defter her testte sıfırdan çalıştırılır.
-Sonuçlar: TEST_SONUCLARI.md (okunur rapor) ve _arac/test_sonuclari.json (PDF rehberi bunu okur).
+Sonuçlar: TEST_SONUCLARI.md.
 """
 import argparse
 import datetime as dt
@@ -233,9 +233,7 @@ def metin_tutarliligi():
     nb = json.loads((KOK / DEFTER).read_text(encoding="utf-8"))
     belgeler = {
         "README.md": ((KOK / "README.md").read_text(encoding="utf-8"), "."),
-        "SAVUNMA_NOTLARI.md": ((KOK / "SAVUNMA_NOTLARI.md").read_text(encoding="utf-8"), ","),
         "Defterdeki yorumlar": ("\n".join("".join(c["source"]) for c in nb["cells"] if c["cell_type"] == "markdown"), ","),
-        "Rapor rehberi (PDF)": ((KOK / "_arac" / "rapor_rehberi.py").read_text(encoding="utf-8"), ","),
     }
     eksik = []
     for ad, (metin, ayr) in belgeler.items():
@@ -364,7 +362,6 @@ def main():
 
     rapor = {"tarih": dt.datetime.now().strftime("%Y-%m-%d %H:%M"), "commit": commit, "ortam": ortam,
              "isletim_sistemi": platform.platform(), "sonuclar": sonuclar}
-    (KOK / "_arac" / "test_sonuclari.json").write_text(json.dumps(rapor, ensure_ascii=False, indent=1), encoding="utf-8")
 
     satir = ["# Test sonuçları", "",
              f"Tarih: {rapor['tarih']} · Test edilen commit: `{commit}` · İşletim sistemi: {rapor['isletim_sistemi']}", "",
