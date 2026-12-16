@@ -1,6 +1,6 @@
 # Test sonuçları
 
-Tarih: 2026-12-16 12:41 · Test edilen commit: `1f5cb76` · İşletim sistemi: Windows-11-10.0.26300-SP0
+Tarih: 2026-12-16 13:08 · Test edilen commit: `428e3bb` · İşletim sistemi: Windows-11-10.0.26300-SP0
 
 - Ana ortam: Python 3.13.14, scikit-learn 1.10.0, numpy 2.2.6, pandas 2.2.3, matplotlib 3.11.2
 - Eski sürüm ortamı: Python 3.13.14, scikit-learn 1.5.2, numpy 2.1.3, pandas 2.2.3, matplotlib 3.9.2
@@ -9,10 +9,10 @@ Her testte depo boş bir klasöre klonlandı ve defter sıfırdan çalıştırı
 
 | No | Test | Sonuç | Ayrıntı | Süre |
 |---|---|---|---|---|
-| T1 | Temiz kopyada baştan sona çalıştırma | **GEÇTİ** | 0 hata, 0 uyarı çıktısı; defterin kendi denetimleri: geçti; 12 grafik üretildi; sonuç tabloları depodakiyle aynı | 128 sn |
-| T2 | İkinci kez çalıştırma (aynı sonuç mu?) | **GEÇTİ** | 5 sonuç tablosundan 5'i, 12 grafikten 12'si bayt bayt aynı | 96 sn |
-| T3 | Eski kütüphane sürümleriyle çalıştırma | **GEÇTİ** | Python 3.13.14, scikit-learn 1.5.2, numpy 2.1.3, pandas 2.2.3, matplotlib 3.9.2: 0 hata; defterin kendi denetimleri geçti; regresyon_ozet.csv, regresyon_detay.csv küçük farklarla değişti, diğer tablolar birebir aynı; en büyük fark 0.0001 (regresyon_ozet.csv: Model 2: Random Forest 0.2317 → 0.2318). Fark yalnız Random Forest regresyonunda 4. ondalıkta: iki sürümün ağaç kurma kodu farklı. Seçilen ayarlar ve model sıralaması aynı | 170 sn |
-| T4 | Veri dosyası olmadan (internetten indirerek) | **GEÇTİ** | İndirilen dosya depodakiyle aynı; sonuç tabloları aynı | 183 sn |
+| T1 | Temiz kopyada baştan sona çalıştırma | **GEÇTİ** | 0 hata, 0 uyarı çıktısı; defterin kendi denetimleri: geçti; 12 grafik üretildi; sonuç tabloları depodakiyle aynı | 76 sn |
+| T2 | İkinci kez çalıştırma (aynı sonuç mu?) | **GEÇTİ** | 5 sonuç tablosundan 5'i, 12 grafikten 12'si bayt bayt aynı | 81 sn |
+| T3 | Eski kütüphane sürümleriyle çalıştırma | **GEÇTİ** | Python 3.13.14, scikit-learn 1.5.2, numpy 2.1.3, pandas 2.2.3, matplotlib 3.9.2: 0 hata; defterin kendi denetimleri geçti; regresyon_ozet.csv, regresyon_detay.csv küçük farklarla değişti, diğer tablolar birebir aynı; en büyük fark 0.0001 (regresyon_ozet.csv: Model 2: Random Forest 0.2317 → 0.2318). Fark yalnız Random Forest regresyonunda 4. ondalıkta: iki sürümün ağaç kurma kodu farklı. Seçilen ayarlar ve model sıralaması aynı | 100 sn |
+| T4 | Veri dosyası olmadan (internetten indirerek) | **GEÇTİ** | İndirilen dosya depodakiyle aynı; sonuç tabloları aynı | 96 sn |
 | T5a | Eğitim–test ayrımı (cihaz ve model grubu) | **GEÇTİ** | ortak satır 0, ortak model grubu 0 (gruplar ham sütunlardan yeniden türetildi); test oranı %20.0; eğitim–test 4G oranı farkı 0.0002 |  |
 | T5b | CV katlarında model grubu ayrımı | **GEÇTİ** | 5 katta eğitim–doğrulama ortak model grubu 0; her eğitim cihazı tam bir kez doğrulamada: evet |  |
 | T5c | Tekrar eden cihazlar iki tarafa bölünmedi | **GEÇTİ** | birebir aynı satır 0; teknik özellikleri aynı 374 fazlalık satır var (aynı modelin farklı satışları), eğitim ile teste bölünmüş grup: 0 |  |
