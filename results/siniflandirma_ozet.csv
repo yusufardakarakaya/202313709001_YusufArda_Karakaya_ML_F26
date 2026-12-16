@@ -1,0 +1,5 @@
+﻿,CV F1,Eğitim F1,Test F1,Test Accuracy,Fark (Eğitim−Test)
+Baseline (en sık sınıf),0.4034,0.4034,0.4033,0.6758,0.0001
+Model 1: kNN,0.8674,0.8844,0.8587,0.8741,0.0257
+Model 2: Random Forest,0.8667,0.8882,0.8542,0.8712,0.034
+Model 3: YSA (MLP),0.8702,0.8625,0.8535,0.8683,0.009

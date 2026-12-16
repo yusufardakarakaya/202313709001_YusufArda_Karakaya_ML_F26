@@ -1,0 +1,9 @@
+﻿Model,Küme,Accuracy,Precision (macro),Recall (macro),F1 (macro)
+Baseline (en sık sınıf),Eğitim,0.6761,0.338,0.5,0.4034
+Baseline (en sık sınıf),Test,0.6758,0.3379,0.5,0.4033
+Model 1: kNN,Eğitim,0.8969,0.8783,0.8917,0.8844
+Model 1: kNN,Test,0.8741,0.8535,0.865,0.8587
+Model 2: Random Forest,Eğitim,0.9008,0.8838,0.8932,0.8882
+Model 2: Random Forest,Test,0.8712,0.8515,0.8571,0.8542
+Model 3: YSA (MLP),Eğitim,0.8769,0.856,0.8709,0.8625
+Model 3: YSA (MLP),Test,0.8683,0.8463,0.8631,0.8535

@@ -1,0 +1,13 @@
+# Ders materyalleri ve kişisel notlar depoya girmez
+*.pdf
+SAVUNMA_NOTLARI.md
+
+# Python / Jupyter
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+
+# Defteri üreten yardımcı betikler (depo dışı)
+_arac/*
+!_arac/testler.py
+
