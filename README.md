@@ -23,7 +23,9 @@ Tüm çalışma tek bir Jupyter/Colab defterindedir: [`telefon_ml_odev.ipynb`](t
 
 ## Çalıştırma
 
-**Google Colab:** <https://colab.research.google.com/> adresinde *Dosya → Not defteri aç → GitHub* sekmesine bu deponun adresini yapıştırın,
+**Google Colab:** doğrudan açmak için: <https://colab.research.google.com/github/yusufardakarakaya/202313709001_YusufArda_Karakaya_ML_F26/blob/main/telefon_ml_odev.ipynb>
+
+Ya da <https://colab.research.google.com/> adresinde *Dosya → Not defteri aç → GitHub* sekmesine bu deponun adresini yapıştırın,
 `telefon_ml_odev.ipynb` dosyasını açıp *Çalışma zamanı → Tümünü çalıştır* deyin. Ek kurulum gerekmez. Çalışma 1–2 dakika sürer.
 
 **Yerel:**

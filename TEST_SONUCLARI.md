@@ -24,6 +24,6 @@ Her testte depo boş bir klasöre klonlandı ve defter sıfırdan çalıştırı
 | T5i | Kümeleme yeniden hesaplandı | **GEÇTİ** | silhouette yeniden 0.454 (defterde 0.454), 4 küme |  |
 | T5j | Baseline en sık sınıfı söylüyor | **GEÇTİ** | tahminler ['yes'], eğitimde en sık sınıf 'yes' |  |
 | T6 | Belgelerdeki sayılar güncel mi? | **GEÇTİ** | 2 belgede 10 ana sonuç arandı: eksik 0 |  |
-| T7 | Gerçek Google Colab'da çalıştırma | **YAPILMADI** | Yapılmadı: Google hesabıyla tarayıcıdan giriş gerekiyor. T1–T4 aynı koşulları (temiz kopya, ek kurulum yok, farklı sürümler, internetten veri) yerelde sağlıyor. GitHub'a yüklendikten sonra bir kez denenmeli. |  |
+| T7 | Gerçek Google Colab'da çalıştırma | **GEÇTİ** | 2026-12-17'de GitHub'daki depodan (commit `c369498`) Colab'da açıldı, *Tümünü çalıştır* ile hatasız tamamlandı. Veri, depo klasörü olmadan Kaggle'dan indirildi |  |
 
-Özet: 16 denetimden 15 GEÇTİ, 0 KALDI, 1 bilgi/yapılmadı.
+Özet: 16 denetimden 16 GEÇTİ, 0 KALDI.
